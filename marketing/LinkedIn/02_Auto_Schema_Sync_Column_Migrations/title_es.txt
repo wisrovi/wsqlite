@@ -1,1 +1,1 @@
-Migraciones sin Alembic: Adición automática de columnas con TableSync.
+Sincronización Automática de Esquemas SQLite desde Modelos Pydantic v2 en Python
