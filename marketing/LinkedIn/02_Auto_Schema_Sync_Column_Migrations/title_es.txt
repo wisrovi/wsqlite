@@ -1,0 +1,1 @@
+Migraciones sin Alembic: Adición automática de columnas con TableSync.

@@ -1,0 +1,1 @@
+Zero-Drift SQLite Schema Sync from Pydantic v2 Models in Python
