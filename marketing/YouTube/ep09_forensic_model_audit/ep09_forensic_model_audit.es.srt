@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,601
+¿Sabes quién modificó o borró un registro crítico en tu SQLite?
+
+2
+00:00:05,821 --> 00:00:11,763
+Iniciamos Temporada 2: pasa de CRUD básico a trazabilidad forense total.
+
+3
+00:00:11,983 --> 00:00:20,475
+ForensicModel registra automáticamente cada INSERT, UPDATE y DELETE en _forensic_audit_log.
+
+4
+00:00:20,695 --> 00:00:35,854
+pip install wsqlite  |  Ep. 10/40: AuditMixin y TimestampMixin automáticos

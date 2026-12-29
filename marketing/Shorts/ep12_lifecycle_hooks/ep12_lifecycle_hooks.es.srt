@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,281
+¿Dónde ejecutas validaciones cruzadas o eventos al mutar un registro?
+
+2
+00:00:05,501 --> 00:00:09,075
+Con SoftDeleteMixin listo (Ep. 11), hoy conectamos eventos del ciclo de vida.
+
+3
+00:00:09,295 --> 00:00:15,835
+Los lifecycle hooks de WSQLite reaccionan limpiamente ante mutaciones del modelo.
+
+4
+00:00:16,055 --> 00:00:28,899
+pip install wsqlite  |  Ep. 13/40: Nombres de tabla personalizados

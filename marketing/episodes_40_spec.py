@@ -87,7 +87,7 @@ RAW_EPISODES = [
      "Tras la auditoría ghost de Ep. 9, hoy estandarizamos metadatos de modelo.",
      "AuditMixin y TimestampMixin añaden trazabilidad automática en src/wsqlite.",
      "Ep. 11/40: Soft Delete sin perder historial",
-     ["from wsqlite import AuditMixin, TimestampMixin", "# Hereda trazabilidad y marcas temporales", "# Suite 11_timestamps y 20_mixins"],
+     ["from wsqlite import AuditMixin, WSQLite", "class Article(AuditMixin): id: int; title: str", "db = WSQLite(Article, 'app.db', soft_delete=True)"],
      "AuditMixin + TimestampMixin  |  20_mixins", "EV-WS-003, EV-WS-009"),
 
     ("ep11_soft_delete_mixin", "T2 · Ep. 11/40", "SoftDeleteMixin: Borrado Lógico Seguro",
@@ -95,7 +95,7 @@ RAW_EPISODES = [
      "Complementando los mixins de Ep. 10, hoy protegemos tus filas contra borrados.",
      "SoftDeleteMixin marca registros eliminados sin destruir la historia en tabla.",
      "Ep. 12/40: Lifecycle Hooks antes y después de guardar",
-     ["from wsqlite import SoftDeleteMixin", "# Borrado lógico verificable en 12_soft_delete", "# Compatible con 19_soft_delete"],
+     ["from wsqlite import SoftDeleteMixin, WSQLite", "class Product(SoftDeleteMixin): id: int; name: str", "db = WSQLite(Product, 'app.db', soft_delete=True)"],
      "SoftDeleteMixin  |  12_soft_delete", "EV-WS-003, EV-WS-009"),
 
     ("ep12_lifecycle_hooks", "T2 · Ep. 12/40", "Lifecycle Hooks para Reglas de Negocio",
@@ -103,7 +103,7 @@ RAW_EPISODES = [
      "Con SoftDeleteMixin listo (Ep. 11), hoy conectamos eventos del ciclo de vida.",
      "Los lifecycle hooks de WSQLite reaccionan limpiamente ante mutaciones del modelo.",
      "Ep. 13/40: Nombres de tabla personalizados",
-     ["# Suite 18_lifecycle_hooks en WSQLite", "# Lógica reactiva desacoplada del controlador", "# Verificado en 27 suites de ejemplo"],
+     ["class User(BaseModel):", "    username: str", "    def pre_save(self): self.username = self.username.lower().strip()"],
      "Lifecycle Hooks  |  18_lifecycle_hooks", "EV-WS-009"),
 
     ("ep13_custom_table_names", "T2 · Ep. 13/40", "Nombres de Tabla Personalizados y Legacy",
@@ -111,7 +111,7 @@ RAW_EPISODES = [
      "Tras los hooks de Ep. 12, hoy adaptamos WSQLite a bases existentes.",
      "La suite 21_custom_table_name permite mapear modelos a tablas específicas.",
      "Ep. 14/40: Índices automáticos para consultas rápidas",
-     ["# Suite 21_custom_table_name", "# Mapea tu BaseModel a tablas legacy", "# Sin reescribir nombres en producción"],
+     ["class LegacyUser(BaseModel): id: int; name: str", "db = WSQLite(LegacyUser, 'app.db', table_name='users')", "db.insert(LegacyUser(id=1, name='Admin'))"],
      "Custom Table Mapping  |  21_custom_table_name", "EV-WS-009"),
 
     ("ep14_auto_indexes", "T2 · Ep. 14/40", "Auto-Índices para Consultas Sub-Milisegundo",
@@ -119,7 +119,7 @@ RAW_EPISODES = [
      "Con tablas mapeadas (Ep. 13), hoy aceleramos búsquedas sin SQL manual.",
      "WSQLite genera índices automáticos documentados en examples/22_auto_indexes.",
      "Ep. 15/40: Relaciones y claves foráneas tipadas",
-     ["# Suite 22_auto_indexes en WSQLite", "# Índices declarativos junto al modelo", "# Latencia media documentada: ~0.2ms"],
+     ["class SearchItem(BaseModel):", "    category: str = Field(..., description='index')", "    slug: str = Field(..., description='unique index')"],
      "Auto Indexes  |  ~0.2ms avg latency", "EV-WS-004, EV-WS-009"),
 
     ("ep15_typed_relationships", "T2 · Ep. 15/40", "Relaciones Tipadas y Foreign Keys Reales",
@@ -127,7 +127,7 @@ RAW_EPISODES = [
      "Tras indexar en Ep. 14, hoy conectamos entidades con integridad real.",
      "WSQLite activa PRAGMA foreign_keys = ON y modela relaciones en 08_relationships y 15_foreign_keys.",
      "Ep. 16/40: Transacciones atómicas Sync y Async",
-     ["# PRAGMA foreign_keys = ON activo por defecto", "# Suites 08_relationships, 15_foreign_keys, 25_relationships", "# Integridad referencial garantizada"],
+     ["class Book(BaseModel):", "    title: str", "    author_id: int = Field(..., description='references:author.id')"],
      "Foreign Keys ON  |  3 Relationship Suites", "EV-WS-007, EV-WS-009"),
 
     ("ep16_atomic_transactions", "T2 · Ep. 16/40", "Transacciones Atómicas Sync y Async",
@@ -135,7 +135,7 @@ RAW_EPISODES = [
      "Cerramos Temporada 2 tras relaciones (Ep. 15) blindando atomicidad.",
      "Transaction y AsyncTransaction garantizan commit o rollback atómico.",
      "Temporada 3 · Ep. 17/40: Vistas declarativas @view",
-     ["from wsqlite import Transaction, AsyncTransaction", "# Commit o rollback automático ante excepciones", "# Suite 05_transactions"],
+     ["from wsqlite import Transaction, AsyncTransaction", "with Transaction('app.db') as tx:", "    tx.execute('UPDATE account SET balance = balance - 100 WHERE id = ?', (1,))"],
      "Transaction + AsyncTransaction  |  05_transactions", "EV-WS-003, EV-WS-009"),
 
     # SEASON 3: Vistas @view, QueryBuilder & SQL Avanzado (Ep 17-24)

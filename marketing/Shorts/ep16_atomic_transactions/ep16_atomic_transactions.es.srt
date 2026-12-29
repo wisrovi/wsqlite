@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,793
+¿Un fallo a mitad de lote deja tu base en estado inconsistente?
+
+2
+00:00:06,013 --> 00:00:11,721
+Cerramos Temporada 2 tras relaciones (Ep. 15) blindando atomicidad.
+
+3
+00:00:11,941 --> 00:00:20,059
+Transaction y AsyncTransaction garantizan commit o rollback atómico.
+
+4
+00:00:20,279 --> 00:00:36,377
+pip install wsqlite  |  Temporada 3 · Ep. 17/40: Vistas declarativas @view

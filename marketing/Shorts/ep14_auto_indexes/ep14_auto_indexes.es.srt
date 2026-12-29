@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,516
+¿Tus consultas WHERE se degradan al crecer la tabla en SQLite?
+
+2
+00:00:05,736 --> 00:00:12,606
+Con tablas mapeadas (Ep. 13), hoy aceleramos búsquedas sin SQL manual.
+
+3
+00:00:12,826 --> 00:00:28,379
+WSQLite genera índices automáticos documentados en examples/22_auto_indexes.
+
+4
+00:00:28,599 --> 00:00:45,070
+pip install wsqlite  |  Ep. 15/40: Relaciones y claves foráneas tipadas

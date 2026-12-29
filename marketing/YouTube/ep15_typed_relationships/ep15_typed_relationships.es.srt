@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,601
+¿Tus tablas relacionadas carecen de integridad referencial en SQLite?
+
+2
+00:00:05,821 --> 00:00:11,711
+Tras indexar en Ep. 14, hoy conectamos entidades con integridad real.
+
+3
+00:00:11,931 --> 00:00:22,790
+WSQLite activa PRAGMA foreign_keys = ON y modela relaciones en 08_relationships y 15_foreign_keys.
+
+4
+00:00:23,010 --> 00:00:36,121
+pip install wsqlite  |  Ep. 16/40: Transacciones atómicas Sync y Async
