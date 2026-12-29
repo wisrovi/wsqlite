@@ -144,7 +144,7 @@ RAW_EPISODES = [
      "Arranca Temporada 3: SQL analítico declarativo en WSQLite v1.4.0+.",
      "@view(name=..., depends_on=..., query=...) ordena el DDL topológicamente.",
      "Ep. 18/40: Protección read-only en vistas con OperationError",
-     ["from wsqlite import view", "@view(name='active_users', depends_on=[], query='SELECT * FROM user')", "# Ordenamiento topológico automático de DDL"],
+     ["from wsqlite import view", "@view(name='active_users', depends_on=[], query='SELECT * FROM user')", "class ActiveUser(BaseModel): id: int; name: str"],
      "@view + Topological DDL  |  v1.4.0+", "EV-WS-006"),
 
     ("ep18_view_readonly_protection", "T3 · Ep. 18/40", "Vistas Read-Only Blindadas con OperationError",
@@ -152,7 +152,7 @@ RAW_EPISODES = [
      "Tras definir @view en Ep. 17, hoy protegemos las vistas contra escritura.",
      "WSQLite bloquea mutaciones sobre vistas lanzando OperationError explícito.",
      "Ep. 19/40: QueryBuilder con JOIN, GROUP BY y HAVING",
-     ["from wsqlite.exceptions import OperationError", "# Mutar una vista @view lanza OperationError", "# Seguridad de lectura en capa ORM"],
+     ["from wsqlite.exceptions import OperationError", "try: db.insert(ActiveUser(id=1, name='Ada'))", "except OperationError as err: print('Vista solo lectura:', err)"],
      "Read-Only View Guard  |  OperationError", "EV-WS-006, EV-WS-010"),
 
     ("ep19_query_builder_joins", "T3 · Ep. 19/40", "QueryBuilder Fluido con JOIN y GROUP BY",
@@ -160,7 +160,7 @@ RAW_EPISODES = [
      "Con vistas listas (Ep. 18), hoy construimos queries analíticas en Python.",
      "QueryBuilder soporta JOIN, GROUP BY, HAVING y UNION con tipado claro.",
      "Ep. 20/40: Agregaciones nativas y métricas rápidas",
-     ["from wsqlite import QueryBuilder", "# Soporte completo: JOIN, GROUP BY, HAVING, UNION", "# Cero concatenación manual insegura"],
+     ["from wsqlite.builders import AdvancedQueryBuilder", "q = AdvancedQueryBuilder('orders').join('user', 'orders.user_id = user.id').group_by('user.id')", "sql, params = q.build_select()"],
      "QueryBuilder  |  JOIN / GROUP BY / HAVING / UNION", "EV-WS-003, EV-WS-010"),
 
     ("ep20_native_aggregations", "T3 · Ep. 20/40", "Agregaciones SQLite Sin Cargar Filas en RAM",
@@ -168,7 +168,7 @@ RAW_EPISODES = [
      "Tras el QueryBuilder de Ep. 19, hoy agregamos directo en el motor SQLite.",
      "La suite 10_aggregations ejecuta COUNT, SUM y métricas dentro de SQLite.",
      "Ep. 21/40: Escape hatch limpio con SQL crudo",
-     ["# Suite 10_aggregations en WSQLite", "# Agregaciones ejecutadas en C dentro de SQLite", "# Consumo <10MB RAM"],
+     ["from wsqlite import get_transaction", "with get_transaction('app.db') as txn:", "    total = txn.execute('SELECT SUM(price) FROM product', ())"],
      "In-Engine Aggregations  |  10_aggregations", "EV-WS-004, EV-WS-009"),
 
     ("ep21_raw_sql_escape_hatch", "T3 · Ep. 21/40", "SQL Crudo Cuando Necesitas Control Total",
@@ -176,7 +176,7 @@ RAW_EPISODES = [
      "Tras agregaciones en Ep. 20, hoy vemos cómo salir del ORM sin fricción.",
      "WSQLite expone ejecución SQL directa documentada en examples/09_raw_sql.",
      "Ep. 22/40: Bulk operations a más de 5,000 inserts/s",
-     ["# Suite 09_raw_sql en WSQLite", "# Ejecuta SQL directo cuando el caso lo exige", "# Sin perder la misma conexión ni el pool"],
+     ["from wsqlite import get_transaction", "with get_transaction('app.db') as txn:", "    count = txn.execute('SELECT COUNT(*) FROM user', ())[0][0]"],
      "Raw SQL Escape Hatch  |  09_raw_sql", "EV-WS-009"),
 
     ("ep22_bulk_operations_5k", "T3 · Ep. 22/40", "Bulk Operations: ~5,000+ Inserts/Seg",
@@ -184,7 +184,7 @@ RAW_EPISODES = [
      "Con SQL crudo cubierto (Ep. 21), hoy aceleramos ingesta masiva.",
      "WSQLite documenta ~5,000+ inserts/s y ~0.2ms medios con suite reproducible.",
      "Ep. 23/40: Logging estructurado con Loguru",
-     ["# Suite 06_bulk_operations + benchmark/run.py", "# ~5,000+ inserts/s | ~0.2ms avg | <10MB RAM", "# Benchmark reproducible en el repositorio"],
+     ["users = [User(id=i, name=f'User{i}') for i in range(1, 1001)]", "db.insert_many(users)", "db.update_many([(User(id=1, name='Updated'), 1)])"],
      "~5,000+ Inserts/s  |  ~0.2ms avg  |  <10MB RAM", "EV-WS-004, EV-WS-009"),
 
     ("ep23_loguru_observability", "T3 · Ep. 23/40", "Trazabilidad de Consultas con Loguru",
@@ -192,7 +192,7 @@ RAW_EPISODES = [
      "Tras el bulk de Ep. 22, hoy activamos observabilidad con Loguru.",
      "WSQLite integra loguru>=0.7.0 y documenta trazas en examples/07_logging.",
      "Ep. 24/40: 12 excepciones personalizadas para control fino",
-     ["# Dependencia core: loguru >=0.7.0", "# Suite 07_logging en WSQLite", "# Diagnóstico claro en desarrollo y producción"],
+     ["from loguru import logger", "logger.add('wsqlite.log', rotation='10 MB')", "db = WSQLite(User, 'app.db')"],
      "Loguru Observability  |  07_logging", "EV-WS-002, EV-WS-009"),
 
     ("ep24_twelve_custom_exceptions", "T3 · Ep. 24/40", "12 Excepciones Tipadas para Manejo Preciso",
@@ -200,7 +200,7 @@ RAW_EPISODES = [
      "Cerramos Temporada 3 tras Loguru (Ep. 23) manejando errores con precisión.",
      "WSQLite define 12 excepciones personalizadas para separar fallos de esquema, vista o lock.",
      "Temporada 4 · Ep. 25/40: Modo WAL y concurrencia real",
-     ["# 12 excepciones personalizadas en WSQLite", "# Distingue OperationError, locks y constraints", "# Código más limpio y resiliente"],
+     ["from wsqlite.exceptions import OperationError, ConnectionError", "try: db.insert(User(id=1, name='Ada'))", "except OperationError as err: print(err)"],
      "12 Custom Exceptions  |  CHANGELOG.md", "EV-WS-010"),
 
     # SEASON 4: Concurrencia WAL, Pools Async & Resiliencia (Ep 25-32)

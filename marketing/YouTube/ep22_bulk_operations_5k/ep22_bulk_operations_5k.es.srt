@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,817
+¿Insertar miles de registros uno a uno tarda minutos en SQLite?
+
+2
+00:00:07,037 --> 00:00:14,739
+Con SQL crudo cubierto (Ep. 21), hoy aceleramos ingesta masiva.
+
+3
+00:00:14,959 --> 00:00:27,120
+WSQLite documenta ~5,000+ inserts/s y ~0.2ms medios con suite reproducible.
+
+4
+00:00:27,340 --> 00:00:44,409
+pip install wsqlite  |  Ep. 23/40: Logging estructurado con Loguru

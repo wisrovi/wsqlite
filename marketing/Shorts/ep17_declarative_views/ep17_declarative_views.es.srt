@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,889
+¿Mantienes scripts SQL sueltos para crear vistas dependientes?
+
+2
+00:00:06,109 --> 00:00:20,265
+Arranca Temporada 3: SQL analítico declarativo en WSQLite v1.4.0+.
+
+3
+00:00:20,485 --> 00:00:30,000
+@view(name=..., depends_on=..., query=...) ordena el DDL topológicamente.
+
+4
+00:00:30,220 --> 00:00:47,150
+pip install wsqlite  |  Ep. 18/40: Protección read-only en vistas con OperationError

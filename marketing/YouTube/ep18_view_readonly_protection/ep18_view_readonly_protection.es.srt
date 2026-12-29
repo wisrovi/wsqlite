@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,807
+¿Alguien intentó hacer insert o delete sobre una vista SQL?
+
+2
+00:00:07,027 --> 00:00:13,929
+Tras definir @view en Ep. 17, hoy protegemos las vistas contra escritura.
+
+3
+00:00:14,149 --> 00:00:23,569
+WSQLite bloquea mutaciones sobre vistas lanzando OperationError explícito.
+
+4
+00:00:23,789 --> 00:00:37,519
+pip install wsqlite  |  Ep. 19/40: QueryBuilder con JOIN, GROUP BY y HAVING

@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,420
+¿Capturas Exception genérico sin distinguir bloqueos ni constraints?
+
+2
+00:00:05,640 --> 00:00:11,998
+Cerramos Temporada 3 tras Loguru (Ep. 23) manejando errores con precisión.
+
+3
+00:00:12,218 --> 00:00:20,709
+WSQLite define 12 excepciones personalizadas para separar fallos de esquema, vista o lock.
+
+4
+00:00:20,929 --> 00:00:35,353
+pip install wsqlite  |  Temporada 4 · Ep. 25/40: Modo WAL y concurrencia real

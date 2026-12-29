@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,004
+¿Bajas toda la tabla a Python solo para contar o sumar columnas?
+
+2
+00:00:05,224 --> 00:00:11,252
+Tras el QueryBuilder de Ep. 19, hoy agregamos directo en el motor SQLite.
+
+3
+00:00:11,472 --> 00:00:18,662
+La suite 10_aggregations ejecuta COUNT, SUM y métricas dentro de SQLite.
+
+4
+00:00:18,882 --> 00:00:34,841
+pip install wsqlite  |  Ep. 21/40: Escape hatch limpio con SQL crudo
