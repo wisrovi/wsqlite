@@ -1,0 +1,97 @@
+{
+  "repository": "wsqlite",
+  "version": "1.5.1",
+  "verified_at": "2026-12-29",
+  "evidences": [
+    {
+      "id": "EV-WS-001",
+      "claim": "wsqlite v1.5.1 es open source bajo licencia MIT, compatible con Python >=3.9 y empaquetado con hatchling",
+      "value": "v1.5.1 | MIT | Python >=3.9",
+      "source": "pyproject.toml",
+      "location": "pyproject.toml#L1-L26",
+      "type": "manifest",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WS-002",
+      "claim": "Dependencias core: pydantic>=2.0.0, loguru>=0.7.0, click>=8.0.0, aiosqlite>=0.19.0; incluye CLI wsqlite = wsqlite.cli:main",
+      "value": "4 core deps + CLI entrypoint",
+      "source": "pyproject.toml",
+      "location": "pyproject.toml#L27-L49",
+      "type": "manifest",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WS-003",
+      "claim": "API pública principal en src/wsqlite/__init__.py: WSQLite, ForensicModel, AuditMixin, SoftDeleteMixin, TimestampMixin, view, QueryBuilder, Transaction, AsyncTransaction, TableSync, AsyncTableSync, ConnectionPool, AsyncConnectionPool, retry_on_lock",
+      "value": "WSQLite + ForensicModel + @view + Pools Sync/Async",
+      "source": "src/wsqlite/__init__.py",
+      "location": "src/wsqlite/__init__.py#L27-L80",
+      "type": "source_code",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WS-004",
+      "claim": "Benchmark documentado en README.md: ~5,000+ inserciones/segundo, ~0.2ms latencia media y <10MB de memoria (con suite reproducible en benchmark/run.py)",
+      "value": "~5,000+ inserts/s | ~0.2ms avg | <10MB RAM",
+      "source": "README.md & benchmark/run.py",
+      "location": "README.md#L73-L79",
+      "type": "benchmark",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WS-005",
+      "claim": "Auditoría forense automática mediante ForensicModel y ghost table _forensic_audit_log para mutaciones INSERT, UPDATE y DELETE",
+      "value": "ForensicModel + _forensic_audit_log",
+      "source": "README.md & test/unit/test_ghost_audit.py",
+      "location": "README.md#L30",
+      "type": "documentation_and_tests",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WS-006",
+      "claim": "Vistas de base de datos declarativas @view(name=..., depends_on=..., query=...) con ordenamiento topológico DDL y protección read-only OperationError (v1.4.0)",
+      "value": "@view + topological depends_on + OperationError",
+      "source": "CHANGELOG.md & src/wsqlite/views.py",
+      "location": "CHANGELOG.md#L8-L14",
+      "type": "changelog_and_source",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WS-007",
+      "claim": "Pooling thread-safe y async con modo WAL por defecto y PRAGMA foreign_keys = ON en pools síncronos y asíncronos (v1.2.2)",
+      "value": "WAL mode + PRAGMA foreign_keys = ON + ConnectionPool/AsyncConnectionPool",
+      "source": "CHANGELOG.md",
+      "location": "CHANGELOG.md#L35-L45",
+      "type": "changelog",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WS-008",
+      "claim": "Suite pytest ejecutada con PYTHONPATH=src: 325 passed, 19 failed en 4.97s (los 19 fallos son pruebas @pytest.mark.asyncio por ausencia de pytest-asyncio en el entorno global)",
+      "value": "325 passed, 19 failed (4.97s)",
+      "source": "pytest",
+      "location": "test/",
+      "type": "test_run",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WS-009",
+      "claim": "27 directorios de ejemplos numerados (01_crud hasta 26_complex_types) más examples/wsqlite",
+      "value": "27 numbered example suites",
+      "source": "examples/",
+      "location": "examples/",
+      "type": "examples",
+      "status": "VERIFIED"
+    },
+    {
+      "id": "EV-WS-010",
+      "claim": "12 excepciones personalizadas, sistema de migraciones versionadas con rollback, QueryBuilder con JOIN/GROUP BY/HAVING/UNION y restricciones compuestas unique:group_name y references:table.column",
+      "value": "12 custom exceptions + QueryBuilder + composite UNIQUE/FK",
+      "source": "CHANGELOG.md",
+      "location": "CHANGELOG.md#L35-L85",
+      "type": "changelog",
+      "status": "VERIFIED"
+    }
+  ]
+}
