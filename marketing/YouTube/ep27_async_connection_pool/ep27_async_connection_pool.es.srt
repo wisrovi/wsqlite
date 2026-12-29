@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:09,228
+¿Bloqueas el event loop de FastAPI haciendo I/O síncrono en SQLite?
+
+2
+00:00:09,448 --> 00:00:16,671
+Tras ConnectionPool en Ep. 26, hoy pasamos a concurrencia asíncrona.
+
+3
+00:00:16,891 --> 00:00:21,851
+AsyncConnectionPool usa aiosqlite>=0.19.0 con WAL y foreign_keys = ON.
+
+4
+00:00:22,071 --> 00:00:34,639
+pip install wsqlite  |  Ep. 28/40: TableSync y AsyncTableSync

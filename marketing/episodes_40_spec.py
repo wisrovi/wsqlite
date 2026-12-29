@@ -209,7 +209,7 @@ RAW_EPISODES = [
      "Arranca Temporada 4: arquitectura concurrente en SQLite con WSQLite.",
      "WSQLite activa modo WAL por defecto en pools síncronos y asíncronos.",
      "Ep. 26/40: ConnectionPool thread-safe",
-     ["# Modo WAL activo por defecto en pools (v1.2.2+)", "# Lectores y escritores concurrentes", "# Sin configuraciones oscuras en cada script"],
+     ["from wsqlite import ConnectionPool", "pool = ConnectionPool('app.db')  # WAL + foreign_keys=ON por defecto", "with pool.connection() as conn: conn.execute('PRAGMA journal_mode')"],
      "WAL Mode Default  |  Concurrent Reads", "EV-WS-007"),
 
     ("ep26_sync_connection_pool", "T4 · Ep. 26/40", "ConnectionPool Thread-Safe en Producción",
@@ -217,7 +217,7 @@ RAW_EPISODES = [
      "Con WAL activo (Ep. 25), hoy reutilizamos conexiones entre hilos.",
      "ConnectionPool gestiona conexiones seguras con PRAGMA foreign_keys = ON.",
      "Ep. 27/40: AsyncConnectionPool con aiosqlite",
-     ["from wsqlite import ConnectionPool", "# Pool thread-safe con WAL y foreign_keys = ON", "# Reutilización de conexiones en servicios"],
+     ["from wsqlite import ConnectionPool", "pool = ConnectionPool('app.db')", "with pool.connection() as conn: rows = conn.execute('SELECT 1').fetchall()"],
      "ConnectionPool  |  Thread-Safe + WAL", "EV-WS-003, EV-WS-007"),
 
     ("ep27_async_connection_pool", "T4 · Ep. 27/40", "AsyncConnectionPool para FastAPI y AsyncIO",
@@ -225,7 +225,7 @@ RAW_EPISODES = [
      "Tras ConnectionPool en Ep. 26, hoy pasamos a concurrencia asíncrona.",
      "AsyncConnectionPool usa aiosqlite>=0.19.0 con WAL y foreign_keys = ON.",
      "Ep. 28/40: TableSync y AsyncTableSync",
-     ["from wsqlite import AsyncConnectionPool", "# Basado en aiosqlite >=0.19.0", "# Ideal para FastAPI y microservicios async"],
+     ["from wsqlite import AsyncConnectionPool", "pool = AsyncConnectionPool('app.db')", "conn = await pool.get_connection(); await conn.execute('SELECT 1')"],
      "AsyncConnectionPool  |  aiosqlite >=0.19.0", "EV-WS-002, EV-WS-003, EV-WS-007"),
 
     ("ep28_tablesync_and_asynctablesync", "T4 · Ep. 28/40", "TableSync y AsyncTableSync por Entidad",
@@ -233,7 +233,7 @@ RAW_EPISODES = [
      "Con AsyncConnectionPool listo (Ep. 27), hoy vemos la interfaz por tabla.",
      "TableSync y AsyncTableSync exponen operaciones limpias sobre cada modelo.",
      "Ep. 29/40: Resiliencia automática con retry_on_lock",
-     ["from wsqlite import TableSync, AsyncTableSync", "# API consistente tanto en sync como en asyncio", "# Exportado directamente en wsqlite/__init__.py"],
+     ["from wsqlite import TableSync, AsyncTableSync", "sync_tbl = TableSync(User, 'app.db')", "async_tbl = AsyncTableSync(User, 'app.db')"],
      "TableSync + AsyncTableSync  |  Dual API", "EV-WS-003"),
 
     ("ep29_retry_on_lock_resilience", "T4 · Ep. 29/40", "retry_on_lock: Cero Caídas por Contención",
@@ -241,7 +241,7 @@ RAW_EPISODES = [
      "Tras TableSync en Ep. 28, hoy blindamos escrituras ante contención.",
      "El decorador retry_on_lock reintenta operaciones ante bloqueos transitorios.",
      "Ep. 30/40: CLI oficial wsqlite con Click",
-     ["from wsqlite import retry_on_lock", "@retry_on_lock()", "def write_batch(): ...", "# Resiliencia ante contención en disco"],
+     ["from wsqlite import retry_on_lock", "@retry_on_lock()", "def write_batch(): db.insert(User(id=1, name='Ada'))"],
      "retry_on_lock  |  Built-in Contention Guard", "EV-WS-003"),
 
     ("ep30_wsqlite_cli_click", "T4 · Ep. 30/40", "CLI Oficial wsqlite desde la Terminal",
@@ -257,7 +257,7 @@ RAW_EPISODES = [
      "Tras la CLI en Ep. 30, hoy recorremos las capacidades de v1.5.",
      "La suite 16_v15_features demuestra las mejoras acumuladas hasta v1.5.1.",
      "Ep. 32/40: Auditoría real de tests: 325 sync vs 19 async",
-     ["# Suite examples/16_v15_features", "# Version actual: wsqlite v1.5.1 (MIT)", "# Documentado en CHANGELOG.md y README.md"],
+     ["class Task(AuditMixin):", "    metadata: dict[str, str] = {}", "db = WSQLite(Task, 'app.db', soft_delete=True)"],
      "WSQLite v1.5.1  |  examples/16_v15_features", "EV-WS-001, EV-WS-009"),
 
     ("ep32_honest_pytest_qa", "T4 · Ep. 32/40", "QA Transparente: 325 Passed y Nota Async",

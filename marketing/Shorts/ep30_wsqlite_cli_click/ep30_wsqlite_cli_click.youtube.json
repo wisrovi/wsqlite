@@ -1,0 +1,34 @@
+{
+  "episode": "Serie WSQLite  |  T4 · Ep. 30/40",
+  "youtube_title": "CLI Oficial wsqlite desde la Terminal (Serie WSQLite  |  T4 · Ep. 30/40) #Shorts",
+  "cohost_voice": "Ana Florence",
+  "primary_voice": "Arquitecto (XTTS-v2 Studio)",
+  "evidence_ids": "EV-WS-002",
+  "tags": [
+    "python",
+    "wsqlite",
+    "sqlite",
+    "pydantic",
+    "Shorts"
+  ],
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "ACTO 1  |  HOOK"
+    },
+    {
+      "time": "00:06",
+      "title": "ACTO 2  |  RECAP & CONTEXTO"
+    },
+    {
+      "time": "00:13",
+      "title": "ACTO 3  |  SOLUCIÓN & DATOS"
+    },
+    {
+      "time": "00:27",
+      "title": "ACTO 4  |  PRUEBA & SIGUIENTE"
+    }
+  ],
+  "pinned_comment": "Prueba WSQLite en 10s: pip install wsqlite — Repo MIT: https://github.com/wisrovi/wsqlite",
+  "render_status": "RENDERED_STUDIO_XTTS_2VOICE"
+}

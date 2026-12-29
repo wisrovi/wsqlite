@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,220
+¿Necesitas inspeccionar tu base sin abrir scripts Python aparte?
+
+2
+00:00:06,440 --> 00:00:13,534
+Con retry_on_lock listo (Ep. 29), hoy usamos la interfaz de línea de comandos.
+
+3
+00:00:13,754 --> 00:00:27,589
+WSQLite instala el comando wsqlite = wsqlite.cli:main impulsado por Click.
+
+4
+00:00:27,809 --> 00:00:54,254
+pip install wsqlite  |  Ep. 31/40: Novedades de la versión 1.5
