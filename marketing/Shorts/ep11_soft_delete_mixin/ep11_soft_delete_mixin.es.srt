@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,697
+¿Un DELETE accidental destruye datos que luego necesitas auditar?
+
+2
+00:00:05,917 --> 00:00:13,289
+Complementando los mixins de Ep. 10, hoy protegemos tus filas contra borrados.
+
+3
+00:00:13,509 --> 00:00:19,633
+SoftDeleteMixin marca registros eliminados sin destruir la historia en tabla.
+
+4
+00:00:19,853 --> 00:00:33,583
+pip install wsqlite  |  Ep. 12/40: Lifecycle Hooks antes y después de guardar

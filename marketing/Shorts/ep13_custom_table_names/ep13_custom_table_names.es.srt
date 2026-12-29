@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,377
+¿Tu esquema heredado usa nombres de tabla distintos a tu clase Python?
+
+2
+00:00:05,597 --> 00:00:12,553
+Tras los hooks de Ep. 12, hoy adaptamos WSQLite a bases existentes.
+
+3
+00:00:12,773 --> 00:00:19,035
+La suite 21_custom_table_name permite mapear modelos a tablas específicas.
+
+4
+00:00:19,255 --> 00:00:32,569
+pip install wsqlite  |  Ep. 14/40: Índices automáticos para consultas rápidas

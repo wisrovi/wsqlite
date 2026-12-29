@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,239
+¿Un pico breve de escrituras tumba tu worker SQLite?
+
+2
+00:00:05,459 --> 00:00:12,777
+Tras TableSync en Ep. 28, hoy blindamos escrituras ante contención.
+
+3
+00:00:12,997 --> 00:00:19,953
+El decorador retry_on_lock reintenta operaciones ante bloqueos transitorios.
+
+4
+00:00:20,173 --> 00:00:33,796
+pip install wsqlite  |  Ep. 30/40: CLI oficial wsqlite con Click

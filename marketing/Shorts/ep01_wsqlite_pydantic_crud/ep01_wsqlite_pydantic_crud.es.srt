@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,932
+¿Sigues escribiendo SQL crudo y diccionarios sin validar sobre SQLite?
+
+2
+00:00:06,152 --> 00:00:19,475
+Arranca la serie WSQLite v1.5.1: modelos Pydantic v2 convertidos en tablas reales.
+
+3
+00:00:19,695 --> 00:00:27,397
+WSQLite(User, 'app.db') crea tabla, valida tipos y ejecuta CRUD tipado.
+
+4
+00:00:27,617 --> 00:00:39,577
+pip install wsqlite  |  Ep. 2/40: Inserciones tipadas y consultas por campo

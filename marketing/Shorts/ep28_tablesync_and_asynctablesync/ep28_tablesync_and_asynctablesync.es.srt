@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,324
+¿Quieres operar tablas individuales en modo síncrono o async?
+
+2
+00:00:05,544 --> 00:00:11,347
+Con AsyncConnectionPool listo (Ep. 27), hoy vemos la interfaz por tabla.
+
+3
+00:00:11,567 --> 00:00:19,739
+TableSync y AsyncTableSync exponen operaciones limpias sobre cada modelo.
+
+4
+00:00:19,959 --> 00:00:33,081
+pip install wsqlite  |  Ep. 29/40: Resiliencia automática con retry_on_lock

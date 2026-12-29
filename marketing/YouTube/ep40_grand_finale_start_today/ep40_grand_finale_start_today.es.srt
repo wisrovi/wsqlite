@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,132
+¿Listo para dejar atrás el SQL repetitivo sin validaciones?
+
+2
+00:00:05,352 --> 00:00:18,206
+Llegamos al Episodio 40/40 tras recorrer 5 temporadas de WSQLite v1.5.1.
+
+3
+00:00:18,426 --> 00:00:27,525
+Instala con pip install wsqlite, revisa las 27 suites y audita todo en GitHub MIT.
+
+4
+00:00:27,745 --> 00:00:41,379
+pip install wsqlite  |  Serie completa · ¡Nos vemos en GitHub!

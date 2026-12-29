@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:04,769
+¿Añadir un campo a tu modelo obliga a borrar la base de datos?
+
+2
+00:00:04,989 --> 00:00:15,337
+Con Auto-ID listo (Ep. 3), hoy evolucionamos esquemas existentes.
+
+3
+00:00:15,557 --> 00:00:22,000
+WSQLite detecta columnas nuevas en tu modelo y migra la tabla de forma segura.
+
+4
+00:00:22,220 --> 00:00:35,075
+pip install wsqlite  |  Ep. 5/40: Migraciones versionadas con rollback

@@ -1,0 +1,33 @@
+{
+  "episode": "Serie WSQLite  |  T5 · Ep. 37/40",
+  "youtube_title": "Cuándo Elegir WSQLite frente a ORMs Pesados (Serie WSQLite  |  T5 · Ep. 37/40)",
+  "cohost_voice": "Sofia Hellen",
+  "primary_voice": "Arquitecto (XTTS-v2 Studio)",
+  "evidence_ids": "EV-WS-002",
+  "tags": [
+    "python",
+    "wsqlite",
+    "sqlite",
+    "pydantic"
+  ],
+  "chapters": [
+    {
+      "time": "00:00",
+      "title": "ACTO 1  |  HOOK"
+    },
+    {
+      "time": "00:06",
+      "title": "ACTO 2  |  RECAP & CONTEXTO"
+    },
+    {
+      "time": "00:14",
+      "title": "ACTO 3  |  SOLUCIÓN & DATOS"
+    },
+    {
+      "time": "00:23",
+      "title": "ACTO 4  |  PRUEBA & SIGUIENTE"
+    }
+  ],
+  "pinned_comment": "Prueba WSQLite en 10s: pip install wsqlite — Repo MIT: https://github.com/wisrovi/wsqlite",
+  "render_status": "RENDERED_STUDIO_XTTS_2VOICE"
+}

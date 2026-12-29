@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,655
+¿Depuras SQL lento sin saber qué query se ejecutó ni cuándo?
+
+2
+00:00:05,875 --> 00:00:12,265
+Tras el bulk de Ep. 22, hoy activamos observabilidad con Loguru.
+
+3
+00:00:12,485 --> 00:00:25,158
+WSQLite integra loguru>=0.7.0 y documenta trazas en examples/07_logging.
+
+4
+00:00:25,378 --> 00:00:38,927
+pip install wsqlite  |  Ep. 24/40: 12 excepciones personalizadas para control fino

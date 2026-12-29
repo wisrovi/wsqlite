@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:07,137
+¿Qué evolucionó exactamente en WSQLite v1.5 frente a versiones previas?
+
+2
+00:00:07,357 --> 00:00:15,060
+Tras la CLI en Ep. 30, hoy recorremos las capacidades de v1.5.
+
+3
+00:00:15,280 --> 00:00:23,537
+La suite 16_v15_features demuestra las mejoras acumuladas hasta v1.5.1.
+
+4
+00:00:23,757 --> 00:00:40,132
+pip install wsqlite  |  Ep. 32/40: Auditoría real de tests: 325 sync vs 19 async

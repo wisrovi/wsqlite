@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,335
+¿Gestionas contadores manuales cada vez que creas un registro?
+
+2
+00:00:05,555 --> 00:00:12,639
+Tras validar inserciones en Ep. 2, hoy automatizamos claves primarias.
+
+3
+00:00:12,859 --> 00:00:20,049
+WSQLite soporta autoincremento y generación automática documentada en examples/13_autoid.
+
+4
+00:00:20,269 --> 00:00:35,620
+pip install wsqlite  |  Ep. 4/40: Evolución de columnas sin perder datos

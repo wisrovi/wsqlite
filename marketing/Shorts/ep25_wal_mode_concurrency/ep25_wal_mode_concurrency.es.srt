@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,185
+¿SQLite te lanza database is locked bajo carga concurrente?
+
+2
+00:00:05,405 --> 00:00:12,414
+Arranca Temporada 4: arquitectura concurrente en SQLite con WSQLite.
+
+3
+00:00:12,634 --> 00:00:19,685
+WSQLite activa modo WAL por defecto en pools síncronos y asíncronos.
+
+4
+00:00:19,905 --> 00:00:32,142
+pip install wsqlite  |  Ep. 26/40: ConnectionPool thread-safe

@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,655
+¿Cómo persistes resultados tipados al final de un pipeline Python?
+
+2
+00:00:05,875 --> 00:00:11,763
+Arranca la Temporada Final: integrando WSQLite en la Suite Wisrovi.
+
+3
+00:00:11,983 --> 00:00:18,576
+La suite 23_wpipe demuestra cómo conectar pasos de pipeline con tablas Pydantic.
+
+4
+00:00:18,796 --> 00:00:33,315
+pip install wsqlite  |  Ep. 34/40: WSQLite + WAuth para credenciales seguras

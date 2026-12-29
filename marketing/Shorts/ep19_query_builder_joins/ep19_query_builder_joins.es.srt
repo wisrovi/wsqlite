@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,999
+¿Concatenas strings SQL propensos a errores para hacer agregaciones?
+
+2
+00:00:07,219 --> 00:00:13,897
+Con vistas listas (Ep. 18), hoy construimos queries analíticas en Python.
+
+3
+00:00:14,117 --> 00:00:19,771
+QueryBuilder soporta JOIN, GROUP BY, HAVING y UNION con tipado claro.
+
+4
+00:00:19,991 --> 00:00:33,347
+pip install wsqlite  |  Ep. 20/40: Agregaciones nativas y métricas rápidas

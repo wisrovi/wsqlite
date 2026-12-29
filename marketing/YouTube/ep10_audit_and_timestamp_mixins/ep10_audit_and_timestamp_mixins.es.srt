@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:07,137
+¿Sigues copiando created_at y updated_at en cada modelo?
+
+2
+00:00:07,357 --> 00:00:13,844
+Tras la auditoría ghost de Ep. 9, hoy estandarizamos metadatos de modelo.
+
+3
+00:00:14,064 --> 00:00:25,062
+AuditMixin y TimestampMixin añaden trazabilidad automática en src/wsqlite.
+
+4
+00:00:25,282 --> 00:00:39,097
+pip install wsqlite  |  Ep. 11/40: Soft Delete sin perder historial

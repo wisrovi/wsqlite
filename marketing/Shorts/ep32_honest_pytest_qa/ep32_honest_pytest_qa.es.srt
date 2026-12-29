@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:07,052
+¿Cuántos proyectos muestran solo métricas bonitas y ocultan dependencias de test?
+
+2
+00:00:07,272 --> 00:00:14,739
+Cerramos Temporada 4 tras v1.5 (Ep. 31) con auditoría real de pytest.
+
+3
+00:00:14,959 --> 00:00:28,464
+Con PYTHONPATH=src: 325 tests sync pasan y 19 async requieren pytest-asyncio.
+
+4
+00:00:28,684 --> 00:00:53,091
+pip install wsqlite  |  Temporada 5 · Ep. 33/40: WSQLite + WPipe en pipelines

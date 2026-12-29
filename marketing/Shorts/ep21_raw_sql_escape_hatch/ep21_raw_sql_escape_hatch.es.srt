@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:08,065
+¿Tu ORM te bloquea cuando una consulta exige SQL específico?
+
+2
+00:00:08,285 --> 00:00:14,815
+Tras agregaciones en Ep. 20, hoy vemos cómo salir del ORM sin fricción.
+
+3
+00:00:15,035 --> 00:00:25,009
+WSQLite expone ejecución SQL directa documentada en examples/09_raw_sql.
+
+4
+00:00:25,229 --> 00:00:38,532
+pip install wsqlite  |  Ep. 22/40: Bulk operations a más de 5,000 inserts/s

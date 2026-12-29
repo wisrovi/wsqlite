@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,324
+¿Tus microservicios tardan minutos en instalar dependencias ORM?
+
+2
+00:00:05,544 --> 00:00:14,441
+Siguiendo el trade-off de Ep. 37, hoy revisamos el manifiesto pyproject.toml.
+
+3
+00:00:14,661 --> 00:00:24,358
+Empaquetado moderno con hatchling, Python >=3.9 y 4 dependencias verificadas.
+
+4
+00:00:24,578 --> 00:00:40,111
+pip install wsqlite  |  Ep. 39/40: 27 suites ejecutables para aprender en 1 día

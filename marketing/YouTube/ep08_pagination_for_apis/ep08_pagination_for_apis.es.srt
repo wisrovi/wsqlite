@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,324
+¿Cargar miles de filas en memoria bloquea tus endpoints?
+
+2
+00:00:05,544 --> 00:00:11,667
+Cerramos Temporada 1 tras tipos complejos (Ep. 7) paginando resultados.
+
+3
+00:00:11,887 --> 00:00:20,144
+WSQLite ofrece paginación directa documentada en examples/04_pagination.
+
+4
+00:00:20,364 --> 00:00:34,467
+pip install wsqlite  |  Temporada 2 · Ep. 9/40: Auditoría forense con ForensicModel
