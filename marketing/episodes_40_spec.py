@@ -70,7 +70,7 @@ RAW_EPISODES = [
      "Cerramos Temporada 1 tras tipos complejos (Ep. 7) paginando resultados.",
      "WSQLite ofrece paginación directa documentada en examples/04_pagination.",
      "Temporada 2 · Ep. 9/40: Auditoría forense con ForensicModel",
-     ["# Suite 04_pagination en WSQLite", "page = db.get_paginated(page=1, per_page=20)", "# Respuestas ligeras y <10MB RAM"],
+     ["# Suite 04_pagination en WSQLite", "page = db.get_page(page=1, per_page=20)", "# Respuestas ligeras y <10MB RAM"],
      "Pagination Ready  |  <10MB RAM Footprint", "EV-WS-004, EV-WS-009"),
 
     # SEASON 2: Auditoría Forense, Mixins & Ciclo de Vida (Ep 9-16)

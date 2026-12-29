@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,359
+¿Tus cambios de esquema en SQLite no tienen historial ni vuelta atrás?
+
+2
+00:00:06,579 --> 00:00:13,769
+Más allá de columnas nuevas (Ep. 4), hoy versionamos cambios con rollback.
+
+3
+00:00:13,989 --> 00:00:19,973
+WSQLite incluye sistema de migraciones versionadas con soporte de rollback.
+
+4
+00:00:20,193 --> 00:00:32,942
+pip install wsqlite  |  Ep. 6/40: Restricciones UNIQUE, NOT NULL y compuestas

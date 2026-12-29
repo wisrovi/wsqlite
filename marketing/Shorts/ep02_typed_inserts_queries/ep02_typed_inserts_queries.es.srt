@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,220
+¿Un string donde esperabas un entero corrompe tu base local?
+
+2
+00:00:06,440 --> 00:00:17,577
+En Ep. 1 vimos WSQLite(User, 'app.db'); hoy insertamos y filtramos con seguridad.
+
+3
+00:00:17,797 --> 00:00:23,825
+Cada insert() valida contra Pydantic v2 antes de tocar disco en SQLite.
+
+4
+00:00:24,045 --> 00:00:37,668
+pip install wsqlite  |  Ep. 3/40: Auto-ID y claves primarias sin fricción

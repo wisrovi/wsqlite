@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,847
+¿Serializas listas y dicts a mano antes de guardarlos en SQLite?
+
+2
+00:00:06,067 --> 00:00:13,023
+Tras blindar constraints en Ep. 6, hoy guardamos estructuras anidadas.
+
+3
+00:00:13,243 --> 00:00:19,505
+WSQLite serializa campos JSON y tipos complejos de forma transparente.
+
+4
+00:00:19,725 --> 00:00:34,372
+pip install wsqlite  |  Ep. 8/40: Paginación eficiente para APIs

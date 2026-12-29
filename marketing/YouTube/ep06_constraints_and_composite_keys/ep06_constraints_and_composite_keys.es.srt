@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,377
+¿Necesitas unicidad combinada entre dos columnas en SQLite?
+
+2
+00:00:05,597 --> 00:00:15,529
+Con migraciones listas (Ep. 5), hoy blindamos integridad referencial.
+
+3
+00:00:15,749 --> 00:00:32,325
+Usa unique:group_name y references:table.column con PRAGMA foreign_keys = ON.
+
+4
+00:00:32,545 --> 00:00:45,582
+pip install wsqlite  |  Ep. 7/40: Tipos complejos y soporte JSON nativo
