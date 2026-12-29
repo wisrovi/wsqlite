@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,697
+¿Tus clientes exigen saber qué cambió exactamente en cada registro?
+
+2
+00:00:05,917 --> 00:00:17,289
+Con WAuth cubierto (Ep. 34), hoy profundizamos en la suite 18_ghost_table_audit.
+
+3
+00:00:17,509 --> 00:00:28,229
+ForensicModel mantiene _forensic_audit_log validado por test_ghost_audit.py.
+
+4
+00:00:28,449 --> 00:00:41,433
+pip install wsqlite  |  Ep. 36/40: Benchmark reproducible paso a paso

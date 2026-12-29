@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,775
+¿Almacenas configuraciones sensibles sin capa criptográfica previa?
+
+2
+00:00:06,995 --> 00:00:15,711
+Tras WPipe en Ep. 33, hoy conectamos WSQLite con WAuth.
+
+3
+00:00:15,931 --> 00:00:21,873
+La suite 24_wauth muestra patrones de integración segura sobre SQLite.
+
+4
+00:00:22,093 --> 00:00:39,204
+pip install wsqlite  |  Ep. 35/40: Auditoría Forense en Entornos Regulados

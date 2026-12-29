@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:05,879
+¿Necesitas SQLAlchemy completo para un servicio ligero con SQLite?
+
+2
+00:00:06,099 --> 00:00:13,929
+Tras el benchmark de Ep. 36, hoy comparamos trade-offs arquitectónicos.
+
+3
+00:00:14,149 --> 00:00:23,153
+Si tu stack es SQLite + Pydantic v2, WSQLite evita boilerplate con solo 4 deps core.
+
+4
+00:00:23,373 --> 00:00:37,700
+pip install wsqlite  |  Ep. 38/40: Arquitectura limpia de 4 dependencias core

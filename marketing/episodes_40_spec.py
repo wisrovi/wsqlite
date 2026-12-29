@@ -274,7 +274,7 @@ RAW_EPISODES = [
      "Arranca la Temporada Final: integrando WSQLite en la Suite Wisrovi.",
      "La suite 23_wpipe demuestra cómo conectar pasos de pipeline con tablas Pydantic.",
      "Ep. 34/40: WSQLite + WAuth para credenciales seguras",
-     ["# Suite examples/23_wpipe en WSQLite", "# Pipelines desacoplados guardando en SQLite WAL", "# Ecosistema compatible Python >=3.9"],
+     ["class PipelineResult(BaseModel): id: int; status: str", "db = WSQLite(PipelineResult, 'runs.db')", "db.insert(PipelineResult(id=1, status='ok'))"],
      "WSQLite + WPipe  |  examples/23_wpipe", "EV-WS-009"),
 
     ("ep34_wsqlite_plus_wauth", "T5 · Ep. 34/40", "WSQLite + WAuth: Integración Segura",
@@ -282,7 +282,7 @@ RAW_EPISODES = [
      "Tras WPipe en Ep. 33, hoy conectamos WSQLite con WAuth.",
      "La suite 24_wauth muestra patrones de integración segura sobre SQLite.",
      "Ep. 35/40: Auditoría Forense en Entornos Regulados",
-     ["# Suite examples/24_wauth en WSQLite", "# Integración documentada en el repositorio", "# Licencia MIT abierta para auditoría"],
+     ["from wauth import WAuth", "auth = WAuth(config_path='wauth.toml')", "auth.set('DB_SECRET', 'token-123')"],
      "WSQLite + WAuth  |  examples/24_wauth", "EV-WS-009"),
 
     ("ep35_ghost_audit_regulated", "T5 · Ep. 35/40", "Trazabilidad en Entornos Auditables con Ghost Table",
@@ -290,7 +290,7 @@ RAW_EPISODES = [
      "Con WAuth cubierto (Ep. 34), hoy profundizamos en la suite 18_ghost_table_audit.",
      "ForensicModel mantiene _forensic_audit_log validado por test_ghost_audit.py.",
      "Ep. 36/40: Benchmark reproducible paso a paso",
-     ["# examples/18_ghost_table_audit + test_ghost_audit.py", "# Registra INSERT, UPDATE y DELETE automáticamente", "# Verificado en tests unitarios"],
+     ["from wsqlite import ForensicModel, WSQLite", "class Order(ForensicModel): id: int; total: float", "db = WSQLite(Order, 'audit.db')"],
      "Ghost Audit Verified  |  test_ghost_audit.py", "EV-WS-005, EV-WS-009"),
 
     ("ep36_reproducible_benchmark", "T5 · Ep. 36/40", "Cómo Reproducir el Benchmark de WSQLite",
@@ -298,7 +298,7 @@ RAW_EPISODES = [
      "Tras auditoría ghost en Ep. 35, hoy corremos el benchmark oficial.",
      "benchmark/run.py respalda las cifras: ~5,000+ inserts/s, ~0.2ms avg y <10MB RAM.",
      "Ep. 37/40: WSQLite frente a SQLite crudo y ORMs pesados",
-     ["# Ejecuta benchmark/run.py en el repositorio", "# ~5,000+ inserts/s | ~0.2ms avg | <10MB RAM", "# Cifras documentadas en README.md"],
+     ["$ python benchmark/run.py", "# ~5,000+ inserts/s | ~0.2ms avg | <10MB RAM", "# Cifras documentadas en README.md"],
      "Reproducible Benchmark  |  benchmark/run.py", "EV-WS-004"),
 
     ("ep37_wsqlite_vs_heavy_orms", "T5 · Ep. 37/40", "Cuándo Elegir WSQLite frente a ORMs Pesados",
@@ -306,7 +306,7 @@ RAW_EPISODES = [
      "Tras el benchmark de Ep. 36, hoy comparamos trade-offs arquitectónicos.",
      "Si tu stack es SQLite + Pydantic v2, WSQLite evita boilerplate con solo 4 deps core.",
      "Ep. 38/40: Arquitectura limpia de 4 dependencias core",
-     ["# Solo 4 dependencias core en pyproject.toml:", "# pydantic>=2.0, loguru, click, aiosqlite", "# Cero motores pesados innecesarios"],
+     ["class User(BaseModel): id: int; name: str", "db = WSQLite(User, 'app.db')", "users = db.get_all()  # Sin modelos ORM duplicados"],
      "4 Core Deps  |  Zero Bloat Architecture", "EV-WS-002"),
 
     ("ep38_zero_bloat_dependencies", "T5 · Ep. 38/40", "4 Dependencias Core y Empaquetado Hatchling",
@@ -314,7 +314,7 @@ RAW_EPISODES = [
      "Siguiendo el trade-off de Ep. 37, hoy revisamos el manifiesto pyproject.toml.",
      "Empaquetado moderno con hatchling, Python >=3.9 y 4 dependencias verificadas.",
      "Ep. 39/40: 27 suites ejecutables para aprender en 1 día",
-     ["# pyproject.toml: build-backend = hatchling.build", "# requires-python >=3.9  |  MIT License", "# Instalación ligera en segundos"],
+     ["$ pip install wsqlite", "# Solo 4 deps core: pydantic, loguru, click, aiosqlite", "# build-backend = hatchling.build | MIT"],
      "Hatchling Build  |  Python >=3.9  |  MIT", "EV-WS-001, EV-WS-002"),
 
     ("ep39_twenty_seven_example_suites", "T5 · Ep. 39/40", "27 Suites de Ejemplos de Cero a Producción",
@@ -322,7 +322,7 @@ RAW_EPISODES = [
      "Con el paquete listo (Ep. 38), hoy te mostramos la ruta práctica.",
      "De 01_crud a 26_complex_types más examples/wsqlite: 27 suites listas para ejecutar.",
      "Ep. 40/40: Gran Final — Instala WSQLite hoy mismo",
-     ["# 27 directorios en examples/ (01_crud -> 26_complex_types)", "# Código ejecutable para cada funcionalidad", "# Aprende con ejemplos reales"],
+     ["$ python examples/01_crud/example.py", "$ python examples/26_complex_types/example.py", "# 27 suites ejecutables en examples/"],
      "27 Example Suites  |  Ready to Run", "EV-WS-009"),
 
     ("ep40_grand_finale_start_today", "T5 · Ep. 40/40", "Final de Serie: Tu SQLite Tipado Hoy Mismo",

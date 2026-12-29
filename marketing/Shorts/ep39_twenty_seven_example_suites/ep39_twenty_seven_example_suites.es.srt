@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:06,625
+¿Por dónde empiezas para dominar WSQLite sin leer documentación eterna?
+
+2
+00:00:06,845 --> 00:00:12,457
+Con el paquete listo (Ep. 38), hoy te mostramos la ruta práctica.
+
+3
+00:00:12,677 --> 00:00:22,235
+De 01_crud a 26_complex_types más examples/wsqlite: 27 suites listas para ejecutar.
+
+4
+00:00:22,455 --> 00:00:40,451
+pip install wsqlite  |  Ep. 40/40: Gran Final — Instala WSQLite hoy mismo
